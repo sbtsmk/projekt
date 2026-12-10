@@ -1,0 +1,12 @@
+Balázs Ádám;12/A;csapóajtó;1567
+Kovács Tamás;Tanárúr;Tanárúr haja dús mint a rántothús;110010110
+Kállai Ádám;12/A;Nonexisztens;55
+Rácz Ferenc;12/A;Dús;676767
+Majom Gábor;12/A;Majom szőrzet;696969
+Pánczél Károly Ádám Károly;12/A;Szétválasztott Vörös tenger;123456
+Török Máté;13/A;programozóhaj;1230
+Misur csaba Marcell;Szabadúszó;hajléktalanszerű;6767
+Ormándi Máté;Fortnitepartner;Enyhén kopasz;123321
+Mécsáros Gergely;12/A;hagyományos kommunizmusba ragadt;567695
+Magyar Csabi;22/C;roadman-es;2500
+Kolompár Ákilesz;10/C;cigány;3000
